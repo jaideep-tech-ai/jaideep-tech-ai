@@ -31,7 +31,7 @@
 
 ## 🚀 About Me
 
-I'm a **Computer Science &amp; Engineering student** at **Lovely Professional University (CGPA 8.09)** and a **full-stack developer**. I recently completed a **6-month Full Stack Web Development internship at Unified Mentor Pvt. Ltd.** (`15 Jun – 15 Dec 2026`), where I built responsive web applications with React.js, Node.js, Express.js, MongoDB, and REST APIs.
+I'm a **Computer Science &amp; Engineering student** at **Lovely Professional University (CGPA 8.98)** and a **full-stack developer**. I recently completed a **6-month Full Stack Web Development internship at Unified Mentor Pvt. Ltd.** (`15 Jun – 15 Dec 2026`), where I built responsive web applications with React.js, Node.js, Express.js, MongoDB, and REST APIs.
 
 I care about shipping software that stays honest and usable — clean architecture, clear separation between `LIVE` and `SIMULATED` states, accessible UI, and real deployments over static slides.
 
@@ -321,7 +321,7 @@ Two verified pull requests **merged** into [`kestra-io/blueprints`](https://gith
 - **Leadership Fundamentals** — EduTech Hub (`Apr 2025`)
 
 **Education**
-- **B.Tech, Computer Science &amp; Engineering** — Lovely Professional University, Phagwara · **CGPA 8.09**
+- **B.Tech, Computer Science &amp; Engineering** — Lovely Professional University, Phagwara · **CGPA 8.98**
 - **Intermediate (PCM)** — DIPS Karol Bagh, Jalandhar City · **80.00%** (`2024–2025`)
 - **Matriculation** — Army Public School, Jalandhar Cantt · **83.33%** (`2022–2023`)
 

@@ -228,7 +228,7 @@ def build_hero():
       <rect x="64" y="198" width="290" height="3" rx="1.5" fill="url(#accentLine)"/>
 
       <text x="64" y="232" font-family="{MONO}" font-size="14.5" font-weight="600" fill="{CYAN}" letter-spacing="2.2">FULL-STACK · APPLIED AI · OPEN SOURCE</text>
-      <text x="64" y="266" font-family="{FONT}" font-size="15" fill="#CBD5E1">B.Tech CSE @ Lovely Professional University (CGPA 8.09)</text>
+      <text x="64" y="266" font-family="{FONT}" font-size="15" fill="#CBD5E1">B.Tech CSE @ Lovely Professional University (CGPA 8.98)</text>
       <text x="64" y="290" font-family="{FONT}" font-size="14" fill="{MUTED}">Shipping Next.js, TypeScript, Node.js &amp; geospatial AI systems that hold up beyond demos.</text>
 
       <g transform="translate(64, 326)">
