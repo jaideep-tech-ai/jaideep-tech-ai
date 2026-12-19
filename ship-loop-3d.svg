@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="Engineering loop: Plan, Build, Test, Ship, Iterate">
+  <title>Engineering loop: Plan, Build, Test, Ship, Iterate</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="52%" stop-color="#0A142C"/>
+      <stop offset="100%" stop-color="#0C1430"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="72%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="28%" cy="62%" r="46%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="68%" stop-color="#8B5CF6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glassShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="strongGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="cardClip"><rect x="0" y="0" width="1200" height="250" rx="18"/></clipPath>
+    
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="250" fill="url(#bgGrad)"/>
+    <rect width="1200" height="250" fill="url(#glowCyan)"/>
+    <rect width="1200" height="250" fill="url(#glowViolet)"/>
+    <rect width="1200" height="250" fill="url(#glowBlue)"/>
+    <text x="48" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#22D3EE" letter-spacing="2">ENGINEERING LOOP · HOW I SHIP</text>
+<rect x="48" y="54" width="1104" height="1" fill="url(#accentLine)" opacity="0.5"/>
+<g><polygon points="94.6,132.0 152.0,165.1 152.0,148.6 94.6,115.4" fill="#102b78" stroke="#60A5FA" stroke-width="0.8"/><polygon points="209.4,132.0 152.0,165.1 152.0,148.6 209.4,115.4" fill="#0a1c4d" stroke="#60A5FA" stroke-width="0.8"/><polygon points="152.0,82.3 209.4,115.4 152.0,148.6 94.6,115.4" fill="#163ca8" stroke="#60A5FA" stroke-width="0.9"/></g>
+<ellipse cx="152" cy="116" rx="42" ry="18" fill="none" stroke="#60A5FA" stroke-width="2" opacity="0.15"><animate attributeName="opacity" values="0.12;0.95;0.12;0.12" keyTimes="0;0.15;0.32;1" dur="7.5s" begin="0.0s" repeatCount="indefinite"/></ellipse>
+<text x="152" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E0F2FE">01</text><text x="152" y="136" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC" letter-spacing="1.2">PLAN</text><text x="152" y="198" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11.5" fill="#94A3B8">Constraints &amp; schema</text>
+<g><polygon points="318.6,132.0 376.0,165.1 376.0,148.6 318.6,115.4" fill="#143783" stroke="#22D3EE" stroke-width="0.8"/><polygon points="433.4,132.0 376.0,165.1 376.0,148.6 433.4,115.4" fill="#0d2354" stroke="#22D3EE" stroke-width="0.8"/><polygon points="376.0,82.3 433.4,115.4 376.0,148.6 318.6,115.4" fill="#1c4db7" stroke="#22D3EE" stroke-width="0.9"/></g>
+<ellipse cx="376" cy="116" rx="42" ry="18" fill="none" stroke="#22D3EE" stroke-width="2" opacity="0.15"><animate attributeName="opacity" values="0.12;0.95;0.12;0.12" keyTimes="0;0.15;0.32;1" dur="7.5s" begin="1.5s" repeatCount="indefinite"/></ellipse>
+<text x="376" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E0F2FE">02</text><text x="376" y="136" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC" letter-spacing="1.2">BUILD</text><text x="376" y="198" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11.5" fill="#94A3B8">Type-safe full stack</text>
+<g><polygon points="542.6,132.0 600.0,165.1 600.0,148.6 542.6,115.4" fill="#3d1679" stroke="#C4B5FD" stroke-width="0.8"/><polygon points="657.4,132.0 600.0,165.1 600.0,148.6 657.4,115.4" fill="#270e4e" stroke="#C4B5FD" stroke-width="0.8"/><polygon points="600.0,82.3 657.4,115.4 600.0,148.6 542.6,115.4" fill="#551fa9" stroke="#C4B5FD" stroke-width="0.9"/></g>
+<ellipse cx="600" cy="116" rx="42" ry="18" fill="none" stroke="#C4B5FD" stroke-width="2" opacity="0.15"><animate attributeName="opacity" values="0.12;0.95;0.12;0.12" keyTimes="0;0.15;0.32;1" dur="7.5s" begin="3.0s" repeatCount="indefinite"/></ellipse>
+<text x="600" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E0F2FE">03</text><text x="600" y="136" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC" letter-spacing="1.2">TEST</text><text x="600" y="198" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11.5" fill="#94A3B8">Auth, QA &amp; edge cases</text>
+<g><polygon points="766.6,132.0 824.0,165.1 824.0,148.6 766.6,115.4" fill="#01496f" stroke="#67E8F9" stroke-width="0.8"/><polygon points="881.4,132.0 824.0,165.1 824.0,148.6 881.4,115.4" fill="#002f47" stroke="#67E8F9" stroke-width="0.8"/><polygon points="824.0,82.3 881.4,115.4 824.0,148.6 766.6,115.4" fill="#01669b" stroke="#67E8F9" stroke-width="0.9"/></g>
+<ellipse cx="824" cy="116" rx="42" ry="18" fill="none" stroke="#67E8F9" stroke-width="2" opacity="0.15"><animate attributeName="opacity" values="0.12;0.95;0.12;0.12" keyTimes="0;0.15;0.32;1" dur="7.5s" begin="4.5s" repeatCount="indefinite"/></ellipse>
+<text x="824" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E0F2FE">04</text><text x="824" y="136" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC" letter-spacing="1.2">SHIP</text><text x="824" y="198" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11.5" fill="#94A3B8">Live Vercel deploy</text>
+<g><polygon points="990.6,132.0 1048.0,165.1 1048.0,148.6 990.6,115.4" fill="#2c2780" stroke="#A5B4FC" stroke-width="0.8"/><polygon points="1105.4,132.0 1048.0,165.1 1048.0,148.6 1105.4,115.4" fill="#1c1952" stroke="#A5B4FC" stroke-width="0.8"/><polygon points="1048.0,82.3 1105.4,115.4 1048.0,148.6 990.6,115.4" fill="#3d36b2" stroke="#A5B4FC" stroke-width="0.9"/></g>
+<ellipse cx="1048" cy="116" rx="42" ry="18" fill="none" stroke="#A5B4FC" stroke-width="2" opacity="0.15"><animate attributeName="opacity" values="0.12;0.95;0.12;0.12" keyTimes="0;0.15;0.32;1" dur="7.5s" begin="6.0s" repeatCount="indefinite"/></ellipse>
+<text x="1048" y="116" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#E0F2FE">05</text><text x="1048" y="136" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" font-weight="800" fill="#F8FAFC" letter-spacing="1.2">ITERATE</text><text x="1048" y="198" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11.5" fill="#94A3B8">Measure &amp; simplify</text>
+<path id="loopPath" d="M 152 115 L 376 115 L 600 115 L 824 115 L 1048 115" fill="none" stroke="rgba(56,189,248,0.28)" stroke-width="2" stroke-dasharray="6 6"/>
+<circle r="5.5" fill="#22D3EE" filter="url(#softGlow)"><animateMotion dur="7.5s" repeatCount="indefinite"><mpath href="#loopPath"/></animateMotion></circle>
+<path id="retPath" d="M 1048 164 C 1048 234, 152 234, 152 164" fill="none" stroke="rgba(139,92,246,0.38)" stroke-width="1.6" stroke-dasharray="5 5"/><circle r="4" fill="#8B5CF6" filter="url(#softGlow)"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#retPath"/></animateMotion></circle><text x="600" y="232" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" fill="#A78BFA" letter-spacing="1.8">FEEDBACK &amp; REFINEMENT LOOP</text>
+    <rect x="0.75" y="0.75" width="1198.5" height="248.5" rx="17.5" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="1.2"/>
+  </g>
+</svg>

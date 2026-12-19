@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="BrandShield AI five-stage pre-publishing compliance pipeline">
+  <title>BrandShield AI five-stage pre-publishing compliance pipeline</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="52%" stop-color="#0A142C"/>
+      <stop offset="100%" stop-color="#0C1430"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="72%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="28%" cy="62%" r="46%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="68%" stop-color="#8B5CF6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="glassShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="strongGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="cardClip"><rect x="0" y="0" width="1200" height="340" rx="18"/></clipPath>
+    
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="340" fill="url(#bgGrad)"/>
+    <rect width="1200" height="340" fill="url(#glowCyan)"/>
+    <rect width="1200" height="340" fill="url(#glowViolet)"/>
+    <rect width="1200" height="340" fill="url(#glowBlue)"/>
+    <text x="48" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#A78BFA" letter-spacing="2">BRANDSHIELD AI · PRE-PUBLISHING GOVERNANCE</text>
+<text x="1152" y="40" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#94A3B8">4 role dashboards · 902 EN/हिन्दी keys</text>
+<rect x="48" y="52" width="1104" height="1" fill="url(#accentLine)" opacity="0.45"/>
+<path id="bsRail" d="M 140 176 L 1060 176" stroke="rgba(167,139,250,0.35)" stroke-width="2" stroke-dasharray="6 5"/>
+<g><polygon points="69.9,186.0 140.0,226.5 140.0,200.7 69.9,160.2" fill="#14389b" stroke="#E0E7FF" stroke-width="0.8"/><polygon points="210.1,186.0 140.0,226.5 140.0,200.7 210.1,160.2" fill="#0c225f" stroke="#E0E7FF" stroke-width="0.8"/><polygon points="140.0,119.8 210.1,160.2 140.0,200.7 69.9,160.2" fill="#225cfe" stroke="#E0E7FF" stroke-width="0.9"/></g>
+<text x="140" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#22D3EE">01</text><text x="140" y="264" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13" font-weight="800" fill="#F8FAFC" letter-spacing="1">INGEST</text><text x="140" y="284" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#94A3B8">Brand rules</text><text x="140" y="300" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#94A3B8">&amp; tokens</text>
+<g><polygon points="299.9,186.0 370.0,226.5 370.0,187.8 299.9,147.4" fill="#3832a4" stroke="#E0E7FF" stroke-width="0.8"/><polygon points="440.1,186.0 370.0,226.5 370.0,187.8 440.1,147.4" fill="#221e64" stroke="#E0E7FF" stroke-width="0.8"/><polygon points="370.0,106.9 440.1,147.4 370.0,187.8 299.9,147.4" fill="#5d52ff" stroke="#E0E7FF" stroke-width="0.9"/></g>
+<text x="370" y="126" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#22D3EE">02</text><text x="370" y="264" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13" font-weight="800" fill="#F8FAFC" letter-spacing="1">PRE-FLIGHT</text><text x="370" y="284" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#94A3B8">Text + visual</text><text x="370" y="300" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#94A3B8">drift scan</text>
+<g><polygon points="529.9,186.0 600.0,226.5 600.0,200.7 529.9,160.2" fill="#6442b1" stroke="#E0E7FF" stroke-width="0.8"/><polygon points="670.1,186.0 600.0,226.5 600.0,200.7 670.1,160.2" fill="#3d286c" stroke="#E0E7FF" stroke-width="0.8"/><polygon points="600.0,119.8 670.1,160.2 600.0,200.7 529.9,160.2" fill="#a46cff" stroke="#E0E7FF" stroke-width="0.9"/></g>
+<text x="600" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#22D3EE">03</text><text x="600" y="264" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13" font-weight="800" fill="#F8FAFC" letter-spacing="1">CITATIONS</text><text x="600" y="284" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#94A3B8">Exact source</text><text x="600" y="300" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#94A3B8">rule findings</text>
+<g><polygon points="759.9,186.0 830.0,226.5 830.0,187.8 759.9,147.4" fill="#015f8f" stroke="#E0E7FF" stroke-width="0.8"/><polygon points="900.1,186.0 830.0,226.5 830.0,187.8 900.1,147.4" fill="#003a57" stroke="#E0E7FF" stroke-width="0.8"/><polygon points="830.0,106.9 900.1,147.4 830.0,187.8 759.9,147.4" fill="#029bea" stroke="#E0E7FF" stroke-width="0.9"/></g>
+<text x="830" y="126" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#22D3EE">04</text><text x="830" y="264" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13" font-weight="800" fill="#F8FAFC" letter-spacing="1">REMEDIATE</text><text x="830" y="284" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#94A3B8">Guided fix</text><text x="830" y="300" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#94A3B8">&amp; re-scan</text>
+<g><polygon points="989.9,186.0 1060.0,226.5 1060.0,200.7 989.9,160.2" fill="#25976e" stroke="#E0E7FF" stroke-width="0.8"/><polygon points="1130.1,186.0 1060.0,226.5 1060.0,200.7 1130.1,160.2" fill="#165c43" stroke="#E0E7FF" stroke-width="0.8"/><polygon points="1060.0,119.8 1130.1,160.2 1060.0,200.7 989.9,160.2" fill="#3df8b4" stroke="#E0E7FF" stroke-width="0.9"/></g>
+<text x="1060" y="138" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" fill="#22D3EE">05</text><text x="1060" y="264" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13" font-weight="800" fill="#F8FAFC" letter-spacing="1">AUDIT LOG</text><text x="1060" y="284" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#94A3B8">SHA-256</text><text x="1060" y="300" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#94A3B8">hash chain</text>
+<line x1="322" y1="115" x2="418" y2="115" stroke="#22D3EE" stroke-width="2.5" filter="url(#softGlow)"><animate attributeName="y1" values="112;196;112" dur="3.0s" repeatCount="indefinite"/><animate attributeName="y2" values="112;196;112" dur="3.0s" repeatCount="indefinite"/></line>
+<circle r="6" fill="#F8FAFC" filter="url(#softGlow)"><animateMotion dur="5.8s" repeatCount="indefinite"><mpath href="#bsRail"/></animateMotion></circle>
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="17.5" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="1.2"/>
+  </g>
+</svg>
