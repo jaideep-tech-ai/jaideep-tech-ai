@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="AI Mythbuster architecture — viral message detection pipeline">
+  <title>AI Mythbuster architecture — viral message detection pipeline</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="55%" stop-color="#0A142C"/>
+      <stop offset="100%" stop-color="#0C1430"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="76%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx="22%" cy="80%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#22D3EE" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#8B5CF6" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="cardClip"><rect x="0" y="0" width="1200" height="340" rx="18"/></clipPath>
+    <marker id="arrowSky" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="arrowCyan" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#22D3EE"/>
+    </marker>
+    <marker id="arrowViolet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#8B5CF6"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#34D399"/>
+    </marker>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="340" fill="url(#bgGrad)"/>
+    <rect width="1200" height="340" fill="url(#glowCyan)"/>
+    <rect width="1200" height="340" fill="url(#glowViolet)"/>
+    <text x="44" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#22D3EE" letter-spacing="1.8">AI MYTHBUSTER · ARCHITECTURE</text>
+    <text x="44" y="64" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="22" font-weight="700" fill="#F8FAFC">Fake Science &amp; Viral Message Detection Pipeline</text>
+    <g transform="translate(918, 32)">
+      <circle cx="8" cy="14" r="4" fill="#3B82F6"/>
+      <text x="17" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#94A3B8">CLIENT</text>
+      <circle cx="78" cy="14" r="4" fill="#22D3EE"/>
+      <text x="87" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#94A3B8">API / ENGINE</text>
+      <circle cx="182" cy="14" r="4" fill="#8B5CF6"/>
+      <text x="191" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#94A3B8">DATA / OUTPUT</text>
+    </g>
+    <path d="M 226 173 L 266 173" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrowSky)" opacity="0.9"/>
+    <circle r="3.2" fill="#38BDF8" filter="url(#softGlow)">
+      <animateMotion path="M 226 173 L 266 173" dur="2.8s" begin="0.0s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M 458 173 L 498 173" fill="none" stroke="#3B82F6" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrowBlue)" opacity="0.9"/>
+    <circle r="3.2" fill="#3B82F6" filter="url(#softGlow)">
+      <animateMotion path="M 458 173 L 498 173" dur="2.8s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M 694 173 L 734 173" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrowCyan)" opacity="0.9"/>
+    <circle r="3.2" fill="#22D3EE" filter="url(#softGlow)">
+      <animateMotion path="M 694 173 L 734 173" dur="2.8s" begin="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M 944 162 L 966 162 L 966 128 L 984 128" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrowViolet)" opacity="0.9"/>
+    <circle r="3.2" fill="#8B5CF6" filter="url(#softGlow)">
+      <animateMotion path="M 944 162 L 966 162 L 966 128 L 984 128" dur="2.8s" begin="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M 944 184 L 966 184 L 966 218 L 984 218" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-linejoin="round" marker-end="url(#arrowViolet)" opacity="0.9"/>
+    <circle r="3.2" fill="#8B5CF6" filter="url(#softGlow)">
+      <animateMotion path="M 944 184 L 966 184 L 966 218 L 984 218" dur="2.8s" begin="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M 1072 254 L 1072 284 L 364 284 L 364 216" fill="none" stroke="#8B5CF6" stroke-width="1.9" stroke-dasharray="6 5" stroke-linejoin="round" marker-end="url(#arrowViolet)" opacity="0.88"/>
+    <circle r="3.5" fill="#8B5CF6" filter="url(#softGlow)">
+      <animateMotion path="M 1072 254 L 1072 284 L 364 284 L 364 216" dur="4.2s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="614" y="272" width="212" height="22" rx="11" fill="rgba(8,15,32,0.94)" stroke="rgba(139,92,246,0.42)" stroke-width="0.95"/>
+    <text x="720" y="287" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.2" font-weight="600" fill="#DDD6FE">Verdict + confidence JSON</text>
+    <g>
+      <rect x="44" y="134" width="182" height="78" rx="12" fill="#0B142A"/>
+      <rect x="44" y="134" width="182" height="78" rx="12" fill="rgba(29,78,216,0.22)" stroke="rgba(147,197,253,0.58)" stroke-width="1.2"/>
+      <rect x="58" y="135" width="154" height="2.4" rx="1.2" fill="#3B82F6" opacity="0.92"/>
+      <text x="135.0" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#94A3B8" letter-spacing="1.2">INPUT</text>
+      <text x="135.0" y="176" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Viral / health claim</text>
+      <text x="135.0" y="194" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#CBD5E1" opacity="0.88">WhatsApp &amp; social text</text>
+    </g>
+    <g>
+      <rect x="270" y="134" width="188" height="78" rx="12" fill="#0B142A"/>
+      <rect x="270" y="134" width="188" height="78" rx="12" fill="rgba(29,78,216,0.22)" stroke="rgba(147,197,253,0.58)" stroke-width="1.2"/>
+      <rect x="284" y="135" width="160" height="2.4" rx="1.2" fill="#3B82F6" opacity="0.92"/>
+      <text x="364.0" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#94A3B8" letter-spacing="1.2">FRONTEND</text>
+      <text x="364.0" y="176" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">React + Vite Client</text>
+      <text x="364.0" y="194" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#CBD5E1" opacity="0.88">Claim input &amp; report UI</text>
+    </g>
+    <g>
+      <rect x="502" y="134" width="192" height="78" rx="12" fill="#0B142A"/>
+      <rect x="502" y="134" width="192" height="78" rx="12" fill="rgba(14,116,144,0.24)" stroke="rgba(103,232,249,0.58)" stroke-width="1.2"/>
+      <rect x="516" y="135" width="164" height="2.4" rx="1.2" fill="#22D3EE" opacity="0.92"/>
+      <text x="598.0" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#94A3B8" letter-spacing="1.2">GATEWAY</text>
+      <text x="598.0" y="176" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Express API</text>
+      <text x="598.0" y="194" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#CBD5E1" opacity="0.88">Validation + rate-limit</text>
+    </g>
+    <g>
+      <rect x="738" y="134" width="206" height="78" rx="12" fill="#0B142A"/>
+      <rect x="738" y="134" width="206" height="78" rx="12" fill="rgba(14,116,144,0.24)" stroke="rgba(103,232,249,0.58)" stroke-width="1.2"/>
+      <rect x="752" y="135" width="178" height="2.4" rx="1.2" fill="#22D3EE" opacity="0.92"/>
+      <text x="841.0" y="156" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#94A3B8" letter-spacing="1.2">ANALYSIS</text>
+      <text x="841.0" y="176" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Indicator Analysis Engine</text>
+      <text x="841.0" y="194" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#CBD5E1" opacity="0.88">Structured claim checks</text>
+    </g>
+    <g>
+      <rect x="988" y="92" width="168" height="72" rx="12" fill="#0B142A"/>
+      <rect x="988" y="92" width="168" height="72" rx="12" fill="rgba(109,40,217,0.24)" stroke="rgba(196,181,253,0.58)" stroke-width="1.2"/>
+      <rect x="1002" y="93" width="140" height="2.4" rx="1.2" fill="#8B5CF6" opacity="0.92"/>
+      <text x="1072.0" y="114" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#94A3B8" letter-spacing="1.2">STORAGE</text>
+      <text x="1072.0" y="134" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">MongoDB</text>
+      <text x="1072.0" y="152" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#CBD5E1" opacity="0.88">History &amp; analytics</text>
+    </g>
+    <g>
+      <rect x="988" y="182" width="168" height="72" rx="12" fill="#0B142A"/>
+      <rect x="988" y="182" width="168" height="72" rx="12" fill="rgba(109,40,217,0.24)" stroke="rgba(196,181,253,0.58)" stroke-width="1.2"/>
+      <rect x="1002" y="183" width="140" height="2.4" rx="1.2" fill="#8B5CF6" opacity="0.92"/>
+      <text x="1072.0" y="204" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" fill="#94A3B8" letter-spacing="1.2">OUTPUT</text>
+      <text x="1072.0" y="224" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Verdict + confidence</text>
+      <text x="1072.0" y="242" text-anchor="middle" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="11" fill="#CBD5E1" opacity="0.88">Indicator breakdown</text>
+    </g>
+    <rect x="44" y="320" width="1112" height="1.5" fill="url(#accentLine)" opacity="0.65"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="17.5" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="1.2"/>
+  </g>
+</svg>

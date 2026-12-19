@@ -100,24 +100,12 @@ Completed a **6-month Full Stack Web Development internship** (`15 Jun 2026 – 
 <details>
 <summary><b>🧾 How a governed full-stack request flows through the system</b></summary>
 
-```mermaid
-sequenceDiagram
-    autonumber
-    participant U as 👤 User
-    participant W as Next.js / React UI
-    participant A as API Route / Express
-    participant S as Auth & Domain Logic
-    participant D as PostgreSQL / MongoDB / SQLite
+<br/>
 
-    U->>W: Submit action or form
-    W->>A: HTTPS request + session/token
-    A->>S: Verify identity, role & schema
-    S->>D: Transactional read / write
-    D-->>S: Persisted record
-    S-->>A: Typed result + audit entry
-    A-->>W: Consistent status & JSON payload
-    W-->>U: Updated UI + clear feedback
-```
+<picture>
+  <source media="(min-width: 768px)" srcset="./assets/request-flow-diagram.svg">
+  <img width="100%" src="./assets/png/request-flow-diagram.png" alt="How a governed full-stack request flows through the system" />
+</picture>
 
 </details>
 
@@ -198,22 +186,12 @@ Full-stack application providing automated preliminary analysis of scientific, h
 <details>
 <summary><b>🧠 Architecture</b></summary>
 
-```mermaid
-flowchart LR
-    M["💬 Viral / health claim"] --> UI["React + Vite Client"]
-    UI --> API["Express API<br/>validation + rate-limit"]
-    API --> AN["Indicator Analysis Engine"]
-    AN --> DB[("MongoDB<br/>history & analytics")]
-    AN --> V["Verdict + confidence"]
-    V --> UI
+<br/>
 
-    classDef c fill:#1d4ed8,stroke:#93c5fd,color:#fff,stroke-width:1px
-    classDef a fill:#0e7490,stroke:#67e8f9,color:#fff,stroke-width:1px
-    classDef o fill:#6d28d9,stroke:#c4b5fd,color:#fff,stroke-width:1px
-    class M,UI c
-    class API,AN a
-    class DB,V o
-```
+<picture>
+  <source media="(min-width: 768px)" srcset="./assets/mythbuster-architecture.svg">
+  <img width="100%" src="./assets/png/mythbuster-architecture.png" alt="AI Mythbuster architecture — viral message detection pipeline" />
+</picture>
 
 </details>
 
